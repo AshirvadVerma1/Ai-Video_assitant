@@ -1,0 +1,12 @@
+[server]
+maxUploadSize = 2000          # MB -- long lecture recordings are big
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#2B50FF"
+backgroundColor = "#F4F5F7"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#12151C"

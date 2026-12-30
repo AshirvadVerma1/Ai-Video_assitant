@@ -1,0 +1,9 @@
+# AI Video Assistant -- everything runs on ONE API key (Gemini).
+# No PyTorch, no Whisper, no ChromaDB, no FFmpeg install needed.
+
+google-genai>=1.0.0          # Gemini API: transcription, analysis, embeddings, chat
+streamlit>=1.40.0            # Web UI
+yt-dlp[default]              # Download audio from YouTube / most video sites
+imageio-ffmpeg>=0.5.1        # Bundled FFmpeg binary (used if ffmpeg is not on PATH)
+numpy>=1.26.0                # Vector search for the chat (RAG)
+python-dotenv>=1.0.0         # Reads GEMINI_API_KEY from .env
